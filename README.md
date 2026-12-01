@@ -5,7 +5,7 @@ A pixel cloud lives on its screen and reacts to how in tune you are: sun when yo
 
 Version 1.0.0 · VST3 and AU · Apple silicon and Intel · macOS 12 or later
 
-Get it on Gumroad: GUMROAD_URL
+Get it on Gumroad: https://sunshoweraudio.gumroad.com/l/kumona
 
 <img src="images/in-tune.png" width="640" alt="Kumona in tune: the screen shows E2, 0.0 cents and 82.41 Hz above three still strobe bands, and the cloud smiles with the sun behind it">
 
