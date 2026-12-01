@@ -1,6 +1,6 @@
 # Kumona design notes
 
-A summary of the main product and interface decisions behind Kumona 1.0.0, and the places where Kumona departs from the sunshower audio design rules.
+A summary of the main product and interface decisions behind Kumona 1.0.1, and the places where Kumona departs from the sunshower audio design rules.
 
 ## Identity and formats
 
@@ -35,14 +35,14 @@ A summary of the main product and interface decisions behind Kumona 1.0.0, and t
 
 ## The cloud
 
-- One still frame per pose in 1.0.0: in tune (the sun behind the cloud) within 1.5 cents; light rain from 1.5 cents, medium rain from 20 and heavy rain from 35; idle after 2 s without signal.
+- One still frame per pose in 1.0.1: in tune (the sun behind the cloud) within 1.5 cents; light rain from 1.5 cents, medium rain from 20 and heavy rain from 35; idle after 2 s without signal.
 - A pose switches back only once the cents are 0.3 past the boundary it crossed, and every pose holds for at least 300 ms, so it doesn't flicker at a boundary.
 - In tune and out of tune are shown by shape as well as colour: the face, the sun or rain, and the signed cents.
 
 ## Colour
 
 - Kumona's colours stay in BigCity's summer light family. Each value is copied from BigCity or derived from a BigCity colour.
-- In 1.0.0 the screen is lilac.
+- In 1.0.1 the screen is lilac.
 - Screen ink is at least 8.8:1 on the screen. The Mute LED is a hollow ring when off and a filled red dot when on.
 - Kumona has no status colours.
 
@@ -57,7 +57,7 @@ A summary of the main product and interface decisions behind Kumona 1.0.0, and t
 ## Accessibility and input
 
 - VoiceOver reads each control's name and role: Tuning, Previous tuning and Next tuning as buttons, Mute as a toggle with its on/off state, and Reference pitch as a slider with its value.
-- Tab order follows reading order: Tuning, Previous tuning, Next tuning, Mute, Reference pitch. Focus shows a 2 px ring. A click doesn't take focus, so the ring shows only for keyboard use.
+- Tab order follows reading order: Tuning, Previous tuning, Next tuning, Mute, Reference pitch. One click anywhere in the window gives it keyboard focus, so Tab works from then on; Shift-Tab goes back. Focus shows a 2 px ring, but only for keyboard focus: a click on a control focuses it without the ring.
 - Every click target is at least 48 × 48, except ▶ for the two longest tuning names (see K9).
 
 ## Design exceptions

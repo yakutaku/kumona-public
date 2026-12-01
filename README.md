@@ -3,7 +3,7 @@
 Kumona (雲・チューナー, model KM-01) is a strobe tuner plugin for macOS by sunshower audio.
 A pixel cloud lives on its screen and reacts to how in tune you are: sun when you're in tune, rain the further off you are.
 
-Version 1.0.0 · VST3 and AU · Apple silicon and Intel · macOS 12 or later
+Version 1.0.1 · VST3 and AU · Apple silicon and Intel · macOS 12 or later
 
 Get it on Gumroad: https://sunshoweraudio.gumroad.com/l/kumona
 
@@ -50,6 +50,6 @@ The analysis thread runs only while the editor is open.
 
 - VoiceOver names: Tuning and Mute (the printed key labels), Previous tuning and Next tuning (the arrows beside the tuning name), and Reference pitch (the A440 readout, a slider with its value). Mute also reports whether it's on.
 - Tab order: Tuning, Previous tuning, Next tuning, Mute, Reference pitch.
-- When Tab starts working: Tab moves between the controls only once one of them has keyboard focus, and a click doesn't give a control focus. In 1.0.0 the way in is to double-click the A440 readout, then press Return or Esc to leave text entry; from there, Tab moves through the controls. Pressing Space or Return on a focused key presses it.
+- When Tab starts working: after one click anywhere in the window. Tab then moves through the controls in that order, and Shift-Tab goes back. A click on a control focuses it without showing the focus ring; the ring shows when focus comes from the keyboard. Pressing Space or Return on a focused key presses it.
 
 More: [design notes](docs/design-notes.md).
